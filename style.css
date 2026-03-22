@@ -1,0 +1,154 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  justify-content: center;
+  background: #645;
+  color: #fde;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 15px 0;
+  background: #978;
+  font-size: 2em;
+  font-weight: 800;
+}
+
+.logo {
+  position: absolute;
+  left: 20px;
+  height: 30px;
+  padding: 5px;
+  background: #000;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.info-box {
+  font-size: 1.5em;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.score-box {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.score-X,
+.score-O {
+  background: #978;
+  font-weight: 600;
+  padding: 5px 20px;
+  padding-bottom: 0;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.board {
+  background: #978;
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  padding: 10px;
+  gap: 5px;
+  border-radius: 10px;
+}
+
+.cell {
+  height: 100px;
+  width: 100px;
+  background: #cab;
+  font-size: 3em;
+  font-weight: 900;
+  text-align: center;
+  align-content: center;
+  border-radius: 10px;
+  transition:
+    box-shadow 0.3s,
+    background 0.2s,
+    color 0.2s,
+    transform 0.1s;
+}
+
+.cell:hover {
+  background: #b9a;
+}
+
+.cell:active {
+  transform: scale(0.95);
+}
+
+.cell.highlight {
+  background: #fde;
+  color: #cab;
+}
+
+.button {
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.restart,
+.reset {
+  box-sizing: content-box;
+  background: #978;
+  margin-top: auto;
+  height: 30px;
+  width: 100px;
+  font-weight: 700;
+  text-align: center;
+  align-content: center;
+  border: 1px solid #cab;
+  border-bottom: 5px solid #cab;
+  border-radius: 25px;
+  transition: border 0.1s;
+}
+
+.restart:hover,
+.reset:hover {
+  border-bottom-width: 4px;
+}
+
+.restart:active,
+.reset:active {
+  border-bottom-width: 1px;
+}
+
+.mode {
+  position: absolute;
+  transform: scale(0.9);
+  bottom: 25px;
+  left: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  color: #978;
+  font-size: 0.8em;
+}
